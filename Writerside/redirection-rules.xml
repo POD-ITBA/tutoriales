@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE rules SYSTEM "https://resources.jetbrains.com/writerside/1.0/redirection-rules.dtd">
 <rules>
-    <!-- format is as follows
-    <rule id="<unique id>">
-        <accepts>page.html</accepts>
+    <rule id="1422d72a">
+        <description>Guías de instalación disponibles en la portada</description>
+        <accepts>install-java.html</accepts>
+        <accepts>install-maven.html</accepts>
+        <accepts>install-archetype.html</accepts>
     </rule>
-    -->
+    <rule id="829f08c">
+        <description>Trabajo con proyectos Maven en IntelliJ IDEA</description>
+        <accepts>intellij-use-with-archetype.html</accepts>
+        <accepts>new-project-with-archetype.html</accepts>
+        <accepts>new-project-from-intellij.html</accepts>
+        <accepts>project-execution.html</accepts>
+    </rule>
+    <rule id="76704d0">
+        <description>Cliente HTTP</description>
+        <accepts>solución-de-problemas-2.html</accepts>
+    </rule>
 </rules>

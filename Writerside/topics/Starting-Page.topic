@@ -5,55 +5,42 @@
        xsi:noNamespaceSchemaLocation="https://resources.jetbrains.com/writerside/1.0/topic.v2.xsd"
        title="Tutoriales" id="Starting-Page">
 
-<!--    A section combines multiple topics dedicated to a specific subject.
-            Add a starting page to provide an overview of the topics in the section.
-            Start with two topics you want to promote in the <spotlight> group,
-            several important topics in the <primary> group (for example, where to start),
-            several less important topics in the <secondary> group (for example, more advanced topics),
-            and optionally add any other relevant topics in the <misc> group as cards and lists of links
-            (maybe related topics from other sections).
-            Only the spotlight section is limited to two topics.
-            For other groups, try to keep the number between 2 and 6, but you can add more if necessary.-->
-
     <section-starting-page>
-        <title>Tutoriales</title>
-        <description>
-            Bienvenido al sitio de tutoriales para la materia 72.42 Programación de Objetos Distribuidos.
-        </description>
+        <title>Programación de Objetos Distribuidos</title>
+        <description>72.42 · Tutoriales</description>
 
-        <!--    Add up to 2 topics that you want to promote. Use the "type" attribute to select an icon.    -->
         <spotlight>
-            <a href="Install-Java.md" type="start" summary="Instalación en macOS, Linux y Windows">Instalación de Java</a>
-            <a href="Install-Maven.md" type="library" summary="Instalación en macOS, Linux y Windows">Instalación de Maven</a>
+            <a href="Install-IntelliJ.md" type="computer" summary="Licencia y configuración del JDK">Instalación de IntelliJ IDEA</a>
+            <a href="Open-Maven-Project-in-IntelliJ.md" type="folder" summary="Desde el pom.xml en IntelliJ IDEA">Abrir un proyecto Maven</a>
         </spotlight>
 
         <primary>
-            <title>Instalación de Herramientas</title>
-            <a href="Install-IntelliJ.md" type="computer"/>
-            <a href="Install-Archetype.md" type="documents"/>
+            <title>Instalación de Java</title>
+            <a href="Install-Java-on-Windows.md" type="install" summary="OpenJDK desde un ZIP">Windows</a>
+            <a href="Install-Java-on-Linux.md" type="install" summary="OpenJDK con Snap">Linux</a>
+            <a href="Install-Java-on-macOS.md" type="install" summary="OpenJDK con Homebrew">macOS</a>
         </primary>
 
         <secondary>
-            <title>Uso del Arquetipo</title>
-            <a href="New-Project-with-Archetype.md" type="development"/>
-            <a href="Project-Execution.md" type="mixed"/>
+            <title>Instalación de Maven</title>
+            <a href="Install-Maven-on-Windows.md" type="library" summary="Maven desde un ZIP">Windows</a>
+            <a href="Install-Maven-on-Linux.md" type="library" summary="Maven con Snap">Linux</a>
+            <a href="Install-Maven-on-macOS.md" type="library" summary="Maven con Homebrew">macOS</a>
         </secondary>
 
         <misc>
             <cards>
-                <title>Uso del IntelliJ</title>
-                <a href="New-Project-from-IntelliJ.md" type="development"/>
-                <a href="IntelliJ-Use-With-Archetype.md" type="mixed"/>
+                <title>Solución de problemas</title>
+                <a href="Troubleshoot-gRPC.md" type="settings" summary="Reconocimiento del código generado"/>
+                <a href="Troubleshoot-HTTP-Client.md" type="bug" summary="Configuración de Protocol Buffers"/>
             </cards>
 
             <links>
                 <group>
-                    <title>Más</title>
-                    <a href="https://github.com/jenv/jenv" summary="jEnv is a command line tool to help you forget how to set
-                     the JAVA_HOME environment variable">jEnv</a>
+                    <title>Más herramientas</title>
+                    <a href="https://github.com/jenv/jenv" summary="Gestión de versiones de Java desde la terminal">jEnv</a>
                 </group>
             </links>
         </misc>
     </section-starting-page>
-
 </topic>

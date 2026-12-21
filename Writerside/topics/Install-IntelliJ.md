@@ -1,4 +1,4 @@
-# Instalación de IntelliJ IDEA
+# Instalación
 
 En este tutorial se cubre la instalación del IDE IntelliJ IDEA y la utilización del kit de desarrollo
 para Java (JDK) ya instalado.
