@@ -6,6 +6,7 @@
     <variables>
         <primary-color>#00a8cc</primary-color>
         <custom-css>custom.css</custom-css>
+        <offline-docs>true</offline-docs>
         <custom-favicons>pod.svg</custom-favicons>
         <header-logo>pod.png</header-logo>
         <product-web-url>https://github.com/POD-ITBA</product-web-url>
